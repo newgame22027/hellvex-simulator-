@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#10151c">
+<title>HELLVEX Simulator — Open City</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="logo">HELLVEX <span>SIMULATOR</span></div><p>Building the city…</p></div>
+<div id="app">
+  <header>
+    <div class="brand">HELLVEX <span>SIMULATOR</span><small>OPEN CITY • WEB EDITION</small></div>
+    <div class="top-actions">
+      <button id="cameraBtn" title="Change camera">CAMERA: CHASE</button>
+      <button id="pauseBtn">PAUSE</button>
+    </div>
+  </header>
+  <main id="gameWrap">
+    <canvas id="game"></canvas>
+    <div class="hud">
+      <div class="hud-card"><small>VEHICLE</small><strong id="vehicleName">SPORT CAR</strong></div>
+      <div class="hud-card speed"><strong id="speed">000</strong><small>KM/H</small></div>
+      <div class="hud-card"><small>GEAR</small><strong id="gear">N</strong></div>
+      <div class="hud-card"><small>FUEL</small><strong id="fuel">100%</strong></div>
+    </div>
+    <div class="mission" id="mission">CITY DRIVE · Explore the streets</div>
+    <div class="start-overlay" id="startOverlay">
+      <div class="start-panel">
+        <div class="eyebrow">WELCOME TO</div>
+        <h1>HELLVEX <span>CITY</span></h1>
+        <p>A browser-based open-city driving prototype.</p>
+        <div class="choice-row">
+          <button class="choice selected" data-vehicle="car">🚗 SPORT CAR</button>
+          <button class="choice" data-vehicle="bike">🏍️ STREET BIKE</button>
+        </div>
+        <button id="startBtn" class="primary">START ENGINE</button>
+        <p class="help">PC: WASD / Arrow keys · Mobile: on-screen controls</p>
+      </div>
+    </div>
+    <div class="pause-overlay hidden" id="pauseOverlay"><div><h2>PAUSED</h2><button id="resumeBtn" class="primary">RESUME</button></div></div>
+    <div class="mobile-controls">
+      <div class="steer">
+        <button data-control="left" aria-label="Steer left">◀</button>
+        <button data-control="right" aria-label="Steer right">▶</button>
+      </div>
+      <div class="pedals">
+        <button data-control="brake" class="brake">BRAKE</button>
+        <button data-control="gas" class="gas">ACCELERATE</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div><span class="dot"></span> PROTOTYPE BUILD 01</div>
+    <div class="footer-actions">
+      <button id="switchBtn">SWITCH VEHICLE</button>
+      <button id="resetBtn">RESET POSITION</button>
+    </div>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
